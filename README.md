@@ -6,7 +6,7 @@ LLM을 캐릭터로 해석한 2D 팬아트 자료입니다. 캐릭터와 버전�
 
 | 캐릭터 | 버전 | 개별 에셋 |
 | --- | --- | --- |
-| [지피쨩](characters/gptchan/) | [Original](characters/gptchan/original/) · [Refine](characters/gptchan/refine/) | 각각 22개 |
+| [지피쨩](characters/gptchan/) | [Original](characters/gptchan/original/) · [Refine](characters/gptchan/refine/) | 각각 22개 · Original 착장 변형 1개 |
 | [제미나이쨩](characters/geminichan/) | [Original](characters/geminichan/original/) | 22개 |
 | [클로드쨩](characters/claudechan/) | [Original](characters/claudechan/original/) | 22개 |
 

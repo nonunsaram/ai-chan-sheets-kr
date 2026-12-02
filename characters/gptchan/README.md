@@ -5,5 +5,5 @@
 | [Original](original/) | [Refine](refine/) |
 | --- | --- |
 | [![지피쨩 Original 통합 보드](original/preview.jpg)](original/sheets/master.png) | [![지피쨩 Refine 통합 보드](refine/preview.jpg)](refine/sheets/master.png) |
-| 확정된 기본 디자인 | 낮게 걸친 흰 후드, 통일한 삼각 헤어핀, 윗단 코발트 포인트를 적용한 스타킹 |
+| 한쪽 소매의 코발트 사각 소용돌이 · [재킷을 벗은 정면](original/assets/variants/01-jacket-off-front.png) | 낮게 걸친 흰 후드, 삼각 헤어핀, 윗단 코발트 포인트를 적용한 스타킹 |
 | [기준 시트](original/reference/gptchan-version-original.png) · [개별 PNG](original/assets/) | [기준 시트](refine/reference/gptchan-version-refine.png) · [개별 PNG](refine/assets/) |
