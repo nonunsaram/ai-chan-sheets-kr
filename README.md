@@ -1,12 +1,12 @@
 # LLM 캐릭터 시트
 
-LLM을 캐릭터로 해석한 2D 팬아트 자료입니다. 캐릭터와 버전별로 기준 시트, 통합 보드, 개별 PNG를 모았습니다.
+특이점이 온다 갤러리에 공유된 LLM 캐릭터 디자인을 바탕으로 그림체와 에셋 구성을 통일한 2D 팬아트 자료입니다. 캐릭터별 기준 시트, 고해상도 통합 보드, 개별 PNG를 모았습니다.
 
 ## 캐릭터
 
 | 캐릭터 | 버전 | 개별 에셋 |
 | --- | --- | --- |
-| [지피쨩](characters/gptchan/) | [Original](characters/gptchan/original/) · [Refine](characters/gptchan/refine/) | 각각 22개 · Original 착장 변형 1개 |
+| [지피쨩](characters/gptchan/) | [Original](characters/gptchan/original/) | 22개 · 착장 변형 1개 |
 | [제미나이쨩](characters/geminichan/) | [Original](characters/geminichan/original/) | 22개 |
 | [클로드쨩](characters/claudechan/) | [Original](characters/claudechan/original/) | 22개 |
 
