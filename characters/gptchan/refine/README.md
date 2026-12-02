@@ -3,7 +3,8 @@
 정면·측면·얼굴 확대의 헤어핀은 속이 빈 흑연색 삼각 프레임, 내부 지지대와 코발트 인레이가 있는 구조입니다.
 스타킹은 차콜 원단에 윗단 코발트 파이핑 한 줄과 바깥쪽 짧은 수평 스티치 두 개를 넣었습니다.
 
-[기준 시트](reference/gptchan-version-refine.png)에서 삼면도와 기본 표정을 원래 픽셀 크기로 분리했습니다. [스타킹 PNG](assets/wardrobe/04-thigh-highs.png)는 1536 × 1024입니다.
+[기준 시트](reference/gptchan-version-refine.png)의 낮게 걸친 흰 후드, 팔 띠, 가슴의 짧은 코발트 루프와 사선 하네스를 살려 삼면도와 표정, 재킷을 다시 그렸습니다. 밝은 2D 채색과 자연스러운 주름은 최신 Original의 표현에 맞췄습니다.
+삼면도는 각각 1024×1536이고, [스타킹 PNG](assets/wardrobe/04-thigh-highs.png)는 1536×1024입니다.
 
 기준 시트의 SHA-256은 `81cde3291c9dd449ebc2bdba070dab524c63ebbd89f6e59e964d4ce16649b330`입니다.
 
