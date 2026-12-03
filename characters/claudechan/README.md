@@ -4,4 +4,4 @@
 
 [![클로드쨩 Original 통합 보드](original/preview.jpg)](original/sheets/master.png)
 
-[Original 에셋 목록](original/) · [고해상도 삼면도](original/sheets/turnaround.png) · [개별 PNG](original/assets/) · [기준 시트](original/reference/claudechan-version-original.png)
+[Original 에셋 목록](original/) · [고해상도 삼면도](original/sheets/turnaround.png) · [개별 PNG](original/assets/) · [기준 시트](../../references/claudechan/claudechan-community-master.jpg)

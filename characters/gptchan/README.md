@@ -6,4 +6,4 @@
 
 한쪽 소매의 코발트 사각 소용돌이와 재킷을 벗은 착장을 포함합니다.
 
-[Original 에셋 목록](original/) · [고해상도 삼면도](original/sheets/turnaround.png) · [개별 PNG](original/assets/) · [재킷을 벗은 정면](original/assets/variants/01-jacket-off-front.png) · [기준 시트](original/reference/gptchan-version-original.png)
+[Original 에셋 목록](original/) · [고해상도 삼면도](original/sheets/turnaround.png) · [개별 PNG](original/assets/) · [재킷을 벗은 착장](original/assets/variants/) · [원전 시트](original/reference/GPT-chan%20Reference.jpg)

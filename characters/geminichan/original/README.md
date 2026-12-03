@@ -1,6 +1,6 @@
 # 제미나이쨩 Version Original
 
-[고해상도 삼면도](sheets/turnaround.png)는 특이점이 온다 갤러리에 공유된 [커뮤니티 원본](reference/geminichan-version-original.png)의 자세와 의상을 참고해 그렸습니다. 정면·측면·후면 PNG는 각각 1024×1536입니다.
+[고해상도 삼면도](sheets/turnaround.png)는 특이점이 온다 갤러리에 공유된 [커뮤니티 원본](../../../references/geminichan/geminichan-community-master.png)의 자세와 의상을 참고해 그렸습니다. 정면·측면·후면 PNG는 각각 1024×1536입니다.
 
 머리에는 검은 X자 핀과 네 꼭짓점 별 핀 두 개를 착용합니다. 위 별은 파랑에서 코랄과 금색으로, 아래 별은 끝의 코랄에서 청록으로 이어지는 A안 그라데이션을 적용했습니다. 정면·측면, 표정 8종, 소품 PNG에서 같은 배색을 사용합니다.
 
