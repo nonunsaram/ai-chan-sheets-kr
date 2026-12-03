@@ -42,7 +42,7 @@
 
 [삼면도](characters/grokchan/revision/sheets/turnaround.png) · [표정](characters/grokchan/revision/sheets/expressions.png) · [의상](characters/grokchan/revision/sheets/wardrobe.png) · [소품](characters/grokchan/revision/sheets/props.png)
 
-[캐릭터 설정과 보너스 일러스트](characters/grokchan/revision/)
+[디자인 노트와 보너스 일러스트](characters/grokchan/revision/)
 
 ## 파일 구성
 

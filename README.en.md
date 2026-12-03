@@ -42,7 +42,7 @@ The collection includes four characters and 89 standalone PNG assets, plus two j
 
 [Turnaround](characters/grokchan/revision/sheets/turnaround.png) · [Expressions](characters/grokchan/revision/sheets/expressions.png) · [Wardrobe](characters/grokchan/revision/sheets/wardrobe.png) · [Props](characters/grokchan/revision/sheets/props.png)
 
-[Character notes and bonus illustration](characters/grokchan/revision/)
+[Design notes and bonus illustration](characters/grokchan/revision/)
 
 ## Files
 
