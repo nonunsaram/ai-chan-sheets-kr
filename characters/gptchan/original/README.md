@@ -19,6 +19,13 @@
 백업 모듈, 접이식 단말기, 커피 텀블러는 지피쨩의 작업 환경을 상상해 만든 소품입니다.
 [통합 보드](sheets/master.png)와 [분류별 보드](sheets/)에서 전체 구성을 볼 수 있습니다.
 
+## 재킷 케이블 상세
+
+케이블은 캐릭터 왼쪽 옆구리 위쪽에서 나와 재킷 바깥을 따라 뒤로 길게 늘어지고, 같은 쪽 뒤 밑단 아래에서 안으로 들어갑니다. 허벅지 파우치는 자체 스트랩으로 고정합니다. 삼면도의 케이블 경로와 재킷 단품은 아래 두 컷을 기준으로 합니다.
+
+- [재킷을 연 모습](assets/details/01-jacket-open.png)
+- [재킷 후면](assets/details/02-jacket-back.png)
+
 ## 착장 변형
 
 검은 홀터넥 이너로 갈아입은 1024×1536 전신 일러스트입니다. [정면 PNG](assets/variants/01-jacket-off-front.png) · [후면 PNG](assets/variants/02-jacket-off-back.png)

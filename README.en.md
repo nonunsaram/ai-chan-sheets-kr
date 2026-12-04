@@ -4,7 +4,7 @@
 
 A fan-art reference collection based on anthropomorphized designs of ChatGPT, Gemini, Claude, and Grok shared on DCInside’s *The Singularity Is Coming* board. The community designs were redrawn in a consistent illustration style and assembled into character sheets, with standalone PNGs for turnaround views, expressions, outfits, and props.
 
-The collection includes four characters and 89 standalone PNG assets, plus two jacket-off views for GPT-chan and a bonus Grok-chan illustration. Select a preview to open the full sheet. On mobile, use the section links below each character to browse the details.
+The collection includes four characters and 111 standalone PNG assets, plus three jacket-off views across GPT-chan and Grok-chan and a bonus Grok-chan illustration. Select a preview to open the full sheet. On mobile, use the section links below each character to browse the details.
 
 ## Characters
 
@@ -33,6 +33,14 @@ The collection includes four characters and 89 standalone PNG assets, plus two j
 [Full sheet PNG](characters/claudechan/original/sheets/master.png) · [Individual assets](characters/claudechan/original/assets/) · [Community reference sheet](references/claudechan/claudechan-community-master.jpg)
 
 [Turnaround](characters/claudechan/original/sheets/turnaround.png) · [Expressions](characters/claudechan/original/sheets/expressions.png) · [Wardrobe](characters/claudechan/original/sheets/wardrobe.png) · [Props](characters/claudechan/original/sheets/props.png)
+
+### Grok-chan · Original
+
+[![Grok-chan Original sheet preview](characters/grokchan/original/preview.jpg)](characters/grokchan/original/sheets/master.png)
+
+[Full sheet PNG](characters/grokchan/original/sheets/master.png) · [Individual assets](characters/grokchan/original/assets/) · [Jacket-off front view](characters/grokchan/original/assets/variants/01-jacket-off-front.png)
+
+[Turnaround](characters/grokchan/original/sheets/turnaround.png) · [Expressions](characters/grokchan/original/sheets/expressions.png) · [Wardrobe](characters/grokchan/original/sheets/wardrobe.png) · [Props](characters/grokchan/original/sheets/props.png) · [Design notes](characters/grokchan/original/)
 
 ### Grok-chan · Revision
 

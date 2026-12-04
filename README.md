@@ -4,7 +4,7 @@
 
 디시인사이드 특이점이 온다 갤러리(특갤)에서 공유된 ChatGPT·Gemini·Claude·Grok 의인화 디자인을 한 가지 그림체와 형식으로 정리한 팬아트 자료입니다. 커뮤니티 참조 시트를 바탕으로 삼면도, 표정, 의상, 소품을 다시 그려 캐릭터마다 통합 시트와 개별 PNG로 모았습니다.
 
-캐릭터 4종과 개별 PNG 89장, 지피쨩 착장 변형 2장과 그록쨩 보너스 일러스트 1장을 수록했습니다. 미리보기를 누르면 통합 시트가 열립니다. 휴대폰에서는 각 캐릭터 아래의 분류별 시트에서 세부를 볼 수 있습니다.
+캐릭터 4종과 개별 PNG 111장, 지피쨩과 그록쨩의 재킷을 벗은 착장 3장, 그록쨩 보너스 일러스트 1장을 수록했습니다. 미리보기를 누르면 통합 시트가 열립니다. 휴대폰에서는 각 캐릭터 아래의 분류별 시트에서 세부를 볼 수 있습니다.
 
 ## 캐릭터
 
@@ -33,6 +33,14 @@
 [통합 시트 PNG](characters/claudechan/original/sheets/master.png) · [개별 에셋](characters/claudechan/original/assets/) · [커뮤니티 참조 시트](references/claudechan/claudechan-community-master.jpg)
 
 [삼면도](characters/claudechan/original/sheets/turnaround.png) · [표정](characters/claudechan/original/sheets/expressions.png) · [의상](characters/claudechan/original/sheets/wardrobe.png) · [소품](characters/claudechan/original/sheets/props.png)
+
+### 그록쨩 · Original
+
+[![그록쨩 Original 통합 시트 미리보기](characters/grokchan/original/preview.jpg)](characters/grokchan/original/sheets/master.png)
+
+[통합 시트 PNG](characters/grokchan/original/sheets/master.png) · [개별 에셋](characters/grokchan/original/assets/) · [재킷을 벗은 정면](characters/grokchan/original/assets/variants/01-jacket-off-front.png)
+
+[삼면도](characters/grokchan/original/sheets/turnaround.png) · [표정](characters/grokchan/original/sheets/expressions.png) · [의상](characters/grokchan/original/sheets/wardrobe.png) · [소품](characters/grokchan/original/sheets/props.png) · [디자인 노트](characters/grokchan/original/)
 
 ### 그록쨩 · Revision
 
